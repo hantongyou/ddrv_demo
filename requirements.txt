@@ -1,0 +1,13 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+websockets==11.0.3
+python-socketio==5.8.0
+python-multipart==0.0.6
+pydantic==1.10.12
+aiofiles==23.1.0
+openai==0.28.0
+sqlalchemy==2.0.23
+aiosqlite==0.19.0
+python-docx==1.1.0
+openpyxl==3.1.2
+

@@ -1,0 +1,152 @@
+.qa-bot-toggle {
+  position: fixed;
+  right: 24px;
+  bottom: 80px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: #165dff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(22, 93, 255, 0.4);
+  z-index: 1000;
+}
+
+.qa-bot-toggle:hover {
+  background: #0e42d2;
+}
+
+.qa-bot-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 140px;
+  width: 360px;
+  max-height: 520px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.qa-bot-header {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e6eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #165dff 0%, #0c8ce9 100%);
+  color: #ffffff;
+}
+
+.qa-bot-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.qa-bot-subtitle {
+  margin-top: 2px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.qa-bot-subtitle span {
+  font-weight: 500;
+}
+
+.qa-bot-close {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.qa-bot-body {
+  padding: 8px 10px;
+  flex: 1;
+  overflow-y: auto;
+  background: #f7f8fa;
+}
+
+.qa-bot-message {
+  margin-bottom: 8px;
+}
+
+.qa-bot-message-role {
+  font-size: 11px;
+  color: #86909c;
+  margin-bottom: 2px;
+}
+
+.qa-bot-message-text {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+  color: #1d2129;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.1);
+}
+
+.qa-bot-message--user .qa-bot-message-text {
+  background: #e8f3ff;
+}
+
+.qa-bot-message-text p {
+  margin: 0 0 2px;
+}
+
+.qa-bot-message-text p:last-child {
+  margin-bottom: 0;
+}
+
+.qa-bot-input-bar {
+  padding: 8px 10px;
+  border-top: 1px solid #e5e6eb;
+  background: #ffffff;
+  display: flex;
+  gap: 6px;
+}
+
+.qa-bot-input {
+  flex: 1;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid #e5e6eb;
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+.qa-bot-input:focus {
+  outline: none;
+  border-color: #165dff;
+  box-shadow: 0 0 0 2px rgba(22, 93, 255, 0.1);
+}
+
+.qa-bot-send {
+  min-width: 56px;
+  border-radius: 6px;
+  border: none;
+  background: #165dff;
+  color: #ffffff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.qa-bot-send:hover {
+  background: #0e42d2;
+}
+
+@media (max-width: 960px) {
+  .qa-bot-panel {
+    width: 90vw;
+    right: 5vw;
+  }
+}
+
+

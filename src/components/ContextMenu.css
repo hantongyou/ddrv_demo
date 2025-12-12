@@ -1,0 +1,33 @@
+.context-menu {
+  position: fixed;
+  background: white;
+  border: 2px solid #002FA7;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 47, 167, 0.3);
+  z-index: 1000;
+  min-width: 150px;
+  overflow: hidden;
+}
+
+.context-menu-item {
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+  color: #002FA7;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #e0e7ff;
+}
+
+.context-menu-item:last-child {
+  border-bottom: none;
+}
+
+.context-menu-item:hover {
+  background: #f0f4ff;
+  color: #0038c4;
+}
+
+.context-menu-item span {
+  display: block;
+}
+
